@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation Agency</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <h2>AutoFlow AI</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Automate Your Business with AI</h1>
+            <p>Smart AI solutions to save time and grow your business.</p>
+            <button>Explore Services</button>
+        </section>
+
+        <section id="services">
+            <section id="services">
+    <h2>Our AI Services</h2>
+    <p class="service-intro">
+        Smart solutions to automate your business.
+    </p>
+
+    <div class="service-tabs">
+        <button onclick="showService('chatbot')">AI Chatbots</button>
+        <button onclick="showService('workflow')">Workflow Automation</button>
+        <button onclick="showService('analytics')">AI Analytics</button>
+    </div>
+
+    <div id="service-content" class="service-content">
+        <h3>AI Chatbots</h3>
+        <p>Automate customer support with intelligent AI chatbots.</p>
+    </div>
+
+    <div class="service-cards">
+
+        <div class="service-card">
+            <h3>🤖 AI Chatbots</h3>
+            <p>Provide 24/7 automated customer support.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>⚙️ Workflow Automation</h3>
+            <p>Automate repetitive business tasks easily.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>📊 AI Analytics</h3>
+            <p>Make smarter decisions using AI insights.</p>
+        </div>
+
+    </div>
+</section>
+        </section>
+
+        <section id="pricing">
+            <section id="pricing">
+    <h2>Our Pricing Plans</h2>
+    <p class="pricing-intro">
+        Choose the best plan for your business.
+    </p>
+
+    <div class="pricing-toggle">
+        <button onclick="changePricing('monthly')">Monthly</button>
+        <button onclick="changePricing('yearly')">Yearly</button>
+    </div>
+
+    <div class="pricing-cards">
+
+        <div class="price-card">
+            <h3>Starter</h3>
+            <h2 class="price" id="starter-price">₹999</h2>
+            <p>For small businesses</p>
+            <ul>
+                <li>AI Chatbot</li>
+                <li>Basic Automation</li>
+                <li>Email Support</li>
+            </ul>
+            <button>Get Started</button>
+        </div>
+
+        <div class="price-card featured">
+            <h3>Professional</h3>
+            <h2 class="price" id="pro-price">₹1999</h2>
+            <p>For growing businesses</p>
+            <ul>
+                <li>Advanced AI Chatbot</li>
+                <li>Workflow Automation</li>
+                <li>Priority Support</li>
+            </ul>
+            <button>Get Started</button>
+        </div>
+
+        <div class="price-card">
+            <h3>Enterprise</h3>
+            <h2 class="price" id="enterprise-price">₹3999</h2>
+            <p>For large businesses</p>
+            <ul>
+                <li>Complete AI Solutions</li>
+                <li>Advanced Analytics</li>
+                <li>24/7 Support</li>
+            </ul>
+            <button>Get Started</button>
+        </div>
+
+    </div>
+</section>
+        </section>
+<section id="calculator">
+    <h2>AI Savings Calculator</h2>
+
+    <p class="calc-intro">
+        Discover how much time and money AI can save for your business.
+    </p>
+
+    <div class="calculator-box">
+
+        <label>Weekly working hours spent on repetitive tasks:</label>
+        <input type="number" id="hours" placeholder="Enter hours" min="1" max="168">
+
+        <label>Value of your work per hour (₹):</label>
+        <input type="number" id="rate" placeholder="Enter amount" min="1">
+
+        <button onclick="calculateSavings()">
+            Calculate Savings
+        </button>
+
+        <div id="result">
+            <h3>Your Estimated Savings</h3>
+            <p id="saved-hours">Time saved: --</p>
+            <p id="saved-money">Money saved: --</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <p class="faq-intro">
+        Find answers to common questions about our AI services.
+    </p>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What is AI Automation?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>AI Automation uses artificial intelligence
+                to perform repetitive tasks automatically.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How can AI help my business?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>AI can save time, improve productivity
+                and automate customer support.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do you provide customer support?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Yes, we provide support for our AI
+                automation services.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Can I change my pricing plan?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Yes, you can choose a suitable plan
+                according to your business needs.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+        <section id="contact">
+          <section id="contact">
+    <h2>Get In Touch</h2>
+
+    <p class="contact-intro">
+        Have a project in mind? Let's discuss your ideas.
+    </p>
+
+    <form id="contact-form">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required minlength="2">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="service">Select Service</label>
+        <select id="service" required>
+            <option value="">Choose a service</option>
+            <option value="AI Chatbots">AI Chatbots</option>
+            <option value="Workflow Automation">Workflow Automation</option>
+            <option value="AI Analytics">AI Analytics</option>
+        </select>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" placeholder="Write your message..." required minlength="10"></textarea>
+
+        <button type="submit">Submit Request</button>
+
+        <p id="form-status" role="status" aria-live="polite"></p>
+
+    </form>
+</section>  
+
+
+
+
+
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+    <footer>
+    <h2>AutoFlow AI</h2>
+
+    <p>Making Businesses Smarter with AI Automation.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 AutoFlow AI. All Rights Reserved.
+    </p>
+</footer>
+</body>
+</html>
